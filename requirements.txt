@@ -1,0 +1,12 @@
+numpy
+pandas
+yfinance
+scikit-learn
+tensorflow
+pandas-ta
+matplotlib
+textblob
+requests
+seaborn
+streamlit
+plotly
